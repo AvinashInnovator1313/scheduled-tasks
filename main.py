@@ -11,8 +11,8 @@ from random import *
 
 
 letters = ["letter_templates/letter_1.txt", "letter_templates/letter_2.txt", "letter_templates/letter_3.txt"]
-my_email = os.environ["my_email"]
-password = os.environ["GMAIL_APP_PASSWORD"]
+MY_EMAIL = os.environ.get("MY_EMAIL")
+MY_PASSWORD = os.environ.get("MY_PASSWORD")
 
 
 
